@@ -11,6 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700;9..40,900&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
 <style>
 :root{
   --bg:#ffffff; --bg2:#f5f8f6; --surface:#ffffff; --surface2:#eef4f0;
@@ -792,7 +793,7 @@ button,a.btn,.mini-btn,.tone-btn,summary{touch-action:manipulation}
         <div class="empty" id="demoEmpty">No invoices yet in this demo.<br>Add one on the left — its full chase plan will appear here, word for word.</div>
       </div>
     </div>
-    <p class="src" style="margin-top:16px">Demo only: invoices stay on this page and are never sent anywhere. Each reminder is sent by you, in one tap, from your own email or WhatsApp.</p>
+    <p class="src" style="margin-top:16px">Invoices you add here stay on this page and are never sent anywhere. Each reminder is sent by you, in one tap, from your own email or WhatsApp.</p>
   </div>
 </section>
 
@@ -869,10 +870,10 @@ button,a.btn,.mini-btn,.tone-btn,summary{touch-action:manipulation}
 <section class="alt" id="unlock">
   <div class="wrap">
     <h2 class="serif">Unlock with just your email</h2>
-    <p class="sec-lede">Pick a plan, enter only your email, and run the pay step. No password, no signup form.</p>
+    <p class="sec-lede">Pick a plan, enter only your email, and pay securely via Paddle. No password, no signup form.</p>
 
     <div class="notice" style="margin-bottom:20px" role="note">
-      <b>Please note:</b> real Paddle checkout is <b>not live yet</b>. The pay step below is a <b>demo only</b> — it charges nothing and no card is charged.
+      <b>Secure payment by Paddle:</b> payments are real and handled securely by Paddle. Paddle handles the card — <b>no card details ever touch Drenzo</b>. Your pack unlocks on this page as soon as payment succeeds.
     </div>
 
     <div style="max-width:560px">
@@ -892,8 +893,8 @@ button,a.btn,.mini-btn,.tone-btn,summary{touch-action:manipulation}
         <form id="payForm">
           <label class="f" for="uEmail">Your email</label>
           <input type="email" id="uEmail" placeholder="you@example.com" required maxlength="100" autocomplete="email">
-          <button class="btn btn-primary" type="submit" style="width:100%;margin-top:16px" id="payBtn">Pay with Paddle — demo (no charge)</button>
-          <p class="status-note" style="margin-top:10px">Demo only: real Paddle checkout is not live yet, so no real checkout opens and nothing is charged. In this demo your chosen plan unlocks instantly on this page.</p>
+          <button class="btn btn-primary" type="submit" style="width:100%;margin-top:16px" id="payBtn">Pay $9 with Paddle</button>
+          <p class="status-note" style="margin-top:10px">Secure checkout by Paddle. Paddle handles your card — no card details ever touch Drenzo. Your chosen plan unlocks on this page as soon as payment succeeds.</p>
         </form>
         <div id="unlockState" style="margin-top:16px"></div>
       </div>
@@ -913,7 +914,7 @@ button,a.btn,.mini-btn,.tone-btn,summary{touch-action:manipulation}
       <p>Only when you add a 4th invoice. The first three are free forever. Starter is $9 for 10 invoices; Pro is $19 for 1 month unlimited.</p></details>
 
     <details><summary>Can I pay for real right now? <span aria-hidden="true">+</span></summary>
-      <p>Not yet. Real Paddle checkout is not live yet, so the pay flow on this page is demo-only — it charges nothing and unlocks your chosen plan on this page only.</p></details>
+      <p>Yes — payments are real and handled securely by Paddle. Starter is $9 one-time for 10 invoices total, and Pro is $19 per month for unlimited invoices. Paddle handles your card — no card details ever touch Drenzo — and your pack unlocks on this page as soon as payment succeeds.</p></details>
 
     <details><summary>What if a client already paid, or asks me to stop? <span aria-hidden="true">+</span></summary>
       <p>Mark the invoice paid, or pause it — one click. Every future reminder for it stops instantly.</p></details>
@@ -974,7 +975,7 @@ button,a.btn,.mini-btn,.tone-btn,summary{touch-action:manipulation}
           <h5>Not a debt-collection service</h5>
           <p>Drenzo is a reminder-preparation tool only. It does not collect debts, contact your clients on its own, report anyone to credit agencies, or start legal proceedings. Every reminder is reviewed and sent by you, from your own email or messaging account, and you are responsible for what you send.</p>
           <h5>Demo notice</h5>
-          <p>The demo and unlock flow on this page currently run in demonstration mode. No real payment is taken and nothing is charged — real Paddle checkout is not live yet. Invoice details you type into the demo stay on this page in your browser and are cleared when you refresh. Prices shown ($9 Starter, $19 Pro) are the intended launch prices and may change before the paid service goes live.</p>
+          <p>The demo on this page runs in your browser: invoice details you type stay on this page and are cleared when you refresh. Paid unlocks are real payments processed securely by Paddle at the prices shown on this page (Starter $9 one-time, Pro $19 per month). Paddle handles your card — no card details ever touch Drenzo.</p>
           <h5>No guarantee of payment</h5>
           <p>Polite, well-timed reminders help many freelancers get paid faster, but Drenzo cannot and does not guarantee that any invoice will be paid, or paid by any particular date. Payment always remains the responsibility of your client.</p>
           <h5>Accuracy and availability</h5>
@@ -997,7 +998,7 @@ button,a.btn,.mini-btn,.tone-btn,summary{touch-action:manipulation}
             <li><b>Your Pay link</b> — if you add one, it is placed inside your reminders so your client can pay you directly.</li>
           </ul>
           <h5>How the demo on this page handles your data</h5>
-          <p>The demo on this page runs entirely in your browser. Invoice details you enter are processed on this page only, are not sent to or stored on our servers, and disappear when you refresh the page. The demo unlock step charges nothing and sends no real email.</p>
+          <p>The demo on this page runs entirely in your browser. Invoice details you enter are processed on this page only, are not sent to or stored on our servers, and disappear when you refresh the page. Paid unlocks are processed by Paddle, and reminders are sent by you from your own accounts.</p>
           <h5>How information is used</h5>
           <ul>
             <li>To provide the service: building your reminder plan and unlocking your pack.</li>
@@ -1006,11 +1007,11 @@ button,a.btn,.mini-btn,.tone-btn,summary{touch-action:manipulation}
             <li>We do not sell your personal information, and we do not use your clients' details for marketing.</li>
           </ul>
           <h5>Payments</h5>
-          <p>Paid unlocks are intended to be processed by Paddle, our payment provider. Your card details are entered with and handled by Paddle — they never touch Drenzo. Paddle's own privacy policy applies to that transaction.</p>
+          <p>Paid unlocks are processed by Paddle, our payment provider. Your card details are entered with and handled by Paddle — they never touch Drenzo. Paddle's own privacy policy applies to that transaction.</p>
           <h5>Cookies</h5>
           <p>This page does not use advertising or tracking cookies. If essential cookies or local storage are used in the live service to remember your unlock state, they will be limited to that purpose.</p>
           <h5>Sharing</h5>
-          <p>We share information only with the service providers needed to run Drenzo (such as the payment provider and email delivery), or where required by law. Reminders are sent by you, from your own accounts — Drenzo does not email your clients for you in this demo.</p>
+          <p>We share information only with the service providers needed to run Drenzo (such as the payment provider and email delivery), or where required by law. Reminders are sent by you, from your own accounts — Drenzo does not email your clients for you.</p>
           <h5>Retention and security</h5>
           <p>We keep the email address linked to an unlock only for as long as your pack is active and as needed for records and support. We use reasonable technical and organisational measures to protect information, but no internet service can be guaranteed completely secure.</p>
           <h5>Your rights</h5>
@@ -1036,7 +1037,7 @@ button,a.btn,.mini-btn,.tone-btn,summary{touch-action:manipulation}
             <li><b>Starter</b> — $9 one-time pack, 10 invoices total.</li>
             <li><b>Pro</b> — $19 for 1 month of unlimited invoices.</li>
           </ul>
-          <p>Prices may change for future purchases; a change never alters a pack you have already bought. Until real checkout is announced as live on this page, the pay flow is a demonstration and no charge is made. Statutory refund rights, where they apply, are not affected by these terms.</p>
+          <p>Prices may change for future purchases; a change never alters a pack you have already bought. Paid unlocks are processed securely by Paddle at the prices shown on this page — Paddle handles your card and no card details ever touch Drenzo. Statutory refund rights, where they apply, are not affected by these terms.</p>
           <h5>4. Your responsibilities</h5>
           <ul>
             <li>Only chase invoices that are genuinely owed to you, and make sure amounts, due dates, and client details you enter are accurate.</li>
@@ -1201,21 +1202,57 @@ button,a.btn,.mini-btn,.tone-btn,summary{touch-action:manipulation}
   });
   renderTpl();
 
-  /* ---------- Unlock (email-only, demo Paddle) ---------- */
+  /* ---------- Unlock (email-only, real Paddle checkout) ---------- */
   var unlockedPlan = null; /* null = free, "starter", "pro" */
   var unlockedEmail = "";
   var selectedPlan = "starter";
+  var pendingPlan = null;
+  var pendingEmail = "";
+  var checkoutOpen = false;
+  var PADDLE_PRICE_IDS = { starter: "pri_01m8bnjh97z5z8kpb6xpt8qs1v", pro: "pri_01m8bnkbd7kj2z405rra5vkdpr" };
   function invoiceLimit(){
     if (unlockedPlan === "pro") return Infinity;
     if (unlockedPlan === "starter") return 10;
     return 3;
   }
   function planLabel(p){ return p === "pro" ? "Pro — $19 · 1 month unlimited" : "Starter — $9 · 10 invoices"; }
+  function setPayBtnBusy(busy){
+    var btn = $("payBtn");
+    if (!btn) return;
+    btn.disabled = busy;
+    if (busy){ btn.textContent = "Opening secure checkout…"; }
+    else { btn.textContent = selectedPlan === "pro" ? "Pay $19 with Paddle" : "Pay $9 with Paddle"; }
+  }
+  function completeUnlock(){
+    if (!pendingPlan) return;
+    unlockedPlan = pendingPlan;
+    unlockedEmail = pendingEmail;
+    checkoutOpen = false;
+    setPayBtnBusy(false);
+    $("unlockState").innerHTML = '<div class="unlocked-banner"><h4>✓ Unlocked — ' + (unlockedPlan === "pro" ? "Pro" : "Starter") + '</h4><p>' + (unlockedPlan === "pro" ? "Unlimited invoices for 1 month. " : "You can now add up to 10 invoices total. ") + 'Unlocked for ' + unlockedEmail.replace(/</g,"&lt;") + '. Payment confirmed by Paddle — no password was created.</p></div>';
+    toast("Unlocked — " + (unlockedPlan === "pro" ? "Pro: unlimited invoices for 1 month." : "Starter: up to 10 invoices total."));
+    pendingPlan = null; pendingEmail = "";
+    renderDemo();
+    document.querySelector("#demo").scrollIntoView({behavior:"smooth", block:"start"});
+  }
+  function handlePaddleEvent(data){
+    if (!data || !data.name) return;
+    if (data.name === "checkout.completed"){ completeUnlock(); }
+    else if (data.name === "checkout.closed"){
+      if (checkoutOpen && pendingPlan && unlockedPlan !== pendingPlan){
+        checkoutOpen = false; pendingPlan = null; pendingEmail = "";
+        setPayBtnBusy(false);
+      }
+    }
+  }
+  if (window.Paddle){
+    try { Paddle.Initialize({ token: "live_bf3ecfd56406860f6eebf3277e6", eventCallback: handlePaddleEvent }); } catch(e){}
+  }
   function setSelectedPlan(p){
     selectedPlan = p;
     var opts = document.querySelectorAll("[data-plan-pick]");
     for (var i=0;i<opts.length;i++){ opts[i].setAttribute("aria-pressed", String(opts[i].getAttribute("data-plan-pick")===p)); }
-    $("payBtn").textContent = p === "pro" ? "Pay $19 with Paddle — demo (no charge)" : "Pay $9 with Paddle — demo (no charge)";
+    if (!checkoutOpen) setPayBtnBusy(false);
   }
   var pickBtns = document.querySelectorAll("[data-plan-pick]");
   for (var pi=0; pi<pickBtns.length; pi++){
@@ -1233,12 +1270,21 @@ button,a.btn,.mini-btn,.tone-btn,summary{touch-action:manipulation}
     e.preventDefault();
     var email = $("uEmail").value.trim();
     if (!email || email.indexOf("@") < 1){ toast("Enter your email to unlock."); return; }
-    unlockedEmail = email;
-    unlockedPlan = selectedPlan;
-    $("unlockState").innerHTML = '<div class="unlocked-banner"><h4>✓ Unlocked — ' + (unlockedPlan === "pro" ? "Pro" : "Starter") + '</h4><p>' + (unlockedPlan === "pro" ? "Unlimited invoices for 1 month (demo). " : "You can now add up to 10 invoices total (demo). ") + 'Unlocked for ' + unlockedEmail.replace(/</g,"&lt;") + '. Demo only — real Paddle checkout is not live yet, so nothing was charged and no password was created.</p></div>';
-    toast("Unlocked — " + (unlockedPlan === "pro" ? "Pro: unlimited invoices (demo, no charge)." : "Starter: up to 10 invoices (demo, no charge)."));
-    renderDemo();
-    document.querySelector("#demo").scrollIntoView({behavior:"smooth", block:"start"});
+    if (!window.Paddle || !window.Paddle.Checkout){ toast("Secure checkout could not load — check your connection and try again."); return; }
+    pendingPlan = selectedPlan;
+    pendingEmail = email;
+    checkoutOpen = true;
+    setPayBtnBusy(true);
+    try {
+      Paddle.Checkout.open({
+        items: [{ priceId: PADDLE_PRICE_IDS[selectedPlan], quantity: 1 }],
+        customer: { email: email }
+      });
+    } catch(err){
+      checkoutOpen = false; pendingPlan = null; pendingEmail = "";
+      setPayBtnBusy(false);
+      toast("Secure checkout could not open — please try again.");
+    }
   });
   setSelectedPlan("starter");
 
@@ -1283,7 +1329,7 @@ button,a.btn,.mini-btn,.tone-btn,summary{touch-action:manipulation}
     var lim = invoiceLimit();
     var fill = $("usageFill"), ut = $("usageText"), ul = $("usageLink"), slot = $("paywallSlot");
     if (unlockedPlan === "pro"){
-      ut.innerHTML = "<b>Pro unlocked</b> — unlimited invoices (demo)";
+      ut.innerHTML = "<b>Pro unlocked</b> — unlimited invoices";
       fill.style.width = "100%"; fill.classList.remove("full");
       ul.textContent = "Pro active ✓"; ul.setAttribute("href","#unlock");
       slot.innerHTML = "";
@@ -1293,7 +1339,7 @@ button,a.btn,.mini-btn,.tone-btn,summary{touch-action:manipulation}
       fill.classList.toggle("full", invoices.length >= lim);
       ul.textContent = unlockedPlan === "starter" ? "Need more? Go Pro →" : "How unlocking works →";
       if (invoices.length >= lim){
-        slot.innerHTML = '<div class="paywall" role="alert"><h4>' + (unlockedPlan === "starter" ? "Your Starter pack is full — 10 of 10 invoices used." : "You've used all 3 free invoices.") + '</h4><p>Unlock with just your email: pick a plan and pay via Paddle. ' + (unlockedPlan === "starter" ? "Pro is $19 for 1 month unlimited." : "Starter $9 for 10 invoices · Pro $19 for 1 month unlimited.") + ' Real Paddle checkout is not live yet — the pay step is demo-only and charges nothing.</p><a class="btn btn-primary btn-small" href="#unlock">Unlock with email only →</a></div>';
+        slot.innerHTML = '<div class="paywall" role="alert"><h4>' + (unlockedPlan === "starter" ? "Your Starter pack is full — 10 of 10 invoices used." : "You've used all 3 free invoices.") + '</h4><p>Unlock with just your email: pick a plan and pay securely via Paddle. ' + (unlockedPlan === "starter" ? "Pro is $19 for 1 month unlimited." : "Starter $9 for 10 invoices · Pro $19 for 1 month unlimited.") + ' Paddle handles your card — no card details ever touch Drenzo.</p><a class="btn btn-primary btn-small" href="#unlock">Unlock with email only →</a></div>';
       } else { slot.innerHTML = ""; }
     }
 
