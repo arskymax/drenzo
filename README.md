@@ -20,6 +20,6 @@ Pricing: Free — first 3 invoices. Starter — $9 for 10 invoices. Pro — $19 
 
 ## Notes
 
-- Real Paddle checkout is not live yet — the pay step on the site is demo-only and charges nothing.
-- The public site does not save demo data — refresh clears it.
+- Real Paddle checkout is live — Starter $9 (₹832) for 10 invoices, Pro $19/month (₹1,757) unlimited, with UPI, card and PayPal via Paddle.
+- The public site does not save data — refresh clears invoices added in the browser.
 - © 2026 All Rights Reserved by Drenzo Corporation Inc.
